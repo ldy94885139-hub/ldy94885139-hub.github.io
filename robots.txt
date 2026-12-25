@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ldy94885139-hub.github.io/sitemap.xml
